@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alfi A.N (@alfia.n4442) — Portofolio Editing &amp; YouTube</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#111115',
+            accent: {
+              indigo: '#6366f1',
+              cyan: '#22d3ee',
+              pink: '#ec4899',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+
+  <div id="scroll-progress" class="fixed top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-indigo-500 via-cyan-400 to-pink-500 z-50"></div>
+
+  
+  <header class="fixed top-3 left-0 right-0 z-40 px-4 sm:px-6">
+    <nav class="max-w-6xl mx-auto glass-card rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-lg shadow-black/5 dark:shadow-black/30">
+      <a href="#beranda" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-cyan-400 to-pink-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/25 group-hover:scale-105 transition-transform">
+          <i data-lucide="clapperboard" class="w-4 h-4"></i>
+        </span>
+        <div class="leading-tight">
+          <span class="font-bold tracking-tight text-sm block" id="nav-brand">Alfi A.N</span>
+          <span class="text-[11px] font-mono text-slate-500 dark:text-zinc-400 block" id="nav-handle">@alfia.n4442</span>
+        </div>
+      </a>
+
+     
+      <div class="hidden md:flex items-center gap-1">
+        <a href="#sorotan" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-900/5 dark:hover:bg-white/5 transition-colors">Sorotan</a>
+        <a href="#katalog" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-900/5 dark:hover:bg-white/5 transition-colors">Katalog Video</a>
+        <a href="#alur" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-900/5 dark:hover:bg-white/5 transition-colors">Alur Editing</a>
+        <a href="#kontak" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-900/5 dark:hover:bg-white/5 transition-colors">Kontak</a>
+      </div>
+
+      
+      <div class="flex items-center gap-2">
+        <button id="open-add-btn" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-cyan-500/30 bg-cyan-500/10 text-cyan-600 dark:text-cyan-300 hover:bg-cyan-500/20 transition-colors">
+          <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+          <span>Tambah Karya</span>
+        </button>
+        <button id="open-customize-btn" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 hover:bg-indigo-500/20 transition-colors" title="Sesuaikan Profil">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          <span>Sesuaikan</span>
+        </button>
+        <button id="theme-toggle" type="button" class="w-9 h-9 rounded-xl flex items-center justify-center border border-slate-200 dark:border-zinc-800 hover:bg-slate-900/5 dark:hover:bg-white/10 transition-colors" aria-label="Ubah Tema">
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-300"></i>
+          <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-slate-700"></i>
+        </button>
+        <button id="mobile-menu-btn" type="button" class="md:hidden w-9 h-9 rounded-xl flex items-center justify-center border border-slate-200 dark:border-zinc-800 hover:bg-slate-900/5 dark:hover:bg-white/10 transition-colors" aria-label="Buka Menu">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </nav>
+
+   
+    <div id="mobile-menu" class="hidden md:hidden max-w-6xl mx-auto mt-2 glass-card rounded-2xl p-3 shadow-xl">
+      <div class="flex flex-col gap-1">
+        <a href="#sorotan" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-900/5 dark:hover:bg-white/5">Sorotan</a>
+        <a href="#katalog" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-900/5 dark:hover:bg-white/5">Katalog Video</a>
+        <a href="#alur" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-900/5 dark:hover:bg-white/5">Alur Editing</a>
+        <a href="#kontak" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-900/5 dark:hover:bg-white/5">Kontak</a>
+        <div class="grid grid-cols-2 gap-2 mt-1">
+          <button id="mobile-add-btn" type="button" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-semibold text-cyan-600 dark:text-cyan-300 bg-cyan-500/10">
+            <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+            <span>Tambah Karya</span>
+          </button>
+          <button id="mobile-customize-btn" type="button" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-semibold text-indigo-600 dark:text-indigo-300 bg-indigo-500/10">
+            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+            <span>Sesuaikan</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="beranda" class="relative min-h-[88vh] flex items-center pt-28 pb-16 px-4 sm:px-6 overflow-hidden timeline-grid">
+    <div class="hero-glow"></div>
+    <div class="max-w-6xl mx-auto w-full grid lg:grid-cols-12 gap-10 items-center relative z-10">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card text-xs font-medium text-slate-600 dark:text-zinc-300">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+          </span>
+          <span>Portofolio YouTube • <span class="font-mono text-indigo-500 dark:text-indigo-300" id="hero-handle">@alfia.n4442</span></span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]">
+          Arsip Editing &amp; Video<br />
+          <span class="gradient-text" id="hero-name">Alfi A.N</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 dark:text-zinc-400 max-w-2xl leading-relaxed" id="hero-bio">
+          Kumpulan video tutorial teknis, gameplay highlight, dan sesi live streaming dari channel YouTube Alfi A.N — disusun rapi dengan pratinjau interaktif, filter kategori, dan statistik tayangan aktual.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+          <a href="#katalog" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 hover:opacity-95 text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 transition-all hover:-translate-y-0.5">
+            <i data-lucide="play-circle" class="w-4 h-4"></i>
+            <span>Jelajahi Katalog</span>
+          </a>
+          <a id="hero-yt-link" href="https://youtube.com/@alfia.n4442?si=LzJfEaSS11Cz9NdE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card hover:bg-slate-900/5 dark:hover:bg-white/10 font-semibold text-sm transition-all">
+            <i data-lucide="youtube" class="w-4 h-4 text-rose-500"></i>
+            <span>Buka Channel YouTube</span>
+          </a>
+        </div>
+
+       
+        <div class="flex items-center gap-3 pt-4">
+          <div class="flex items-end gap-[3px] h-5" aria-hidden="true">
+            <span class="w-1 h-2 bg-indigo-500 rounded-full waveform-bar" style="animation-delay:0s"></span>
+            <span class="w-1 h-4 bg-cyan-400 rounded-full waveform-bar" style="animation-delay:0.15s"></span>
+            <span class="w-1 h-3 bg-pink-500 rounded-full waveform-bar" style="animation-delay:0.3s"></span>
+            <span class="w-1 h-5 bg-indigo-400 rounded-full waveform-bar" style="animation-delay:0.45s"></span>
+            <span class="w-1 h-2.5 bg-cyan-300 rounded-full waveform-bar" style="animation-delay:0.6s"></span>
+          </div>
+          <p class="text-xs font-mono text-slate-500 dark:text-zinc-400" id="hero-role">Video Creator • Gaming &amp; Tutorial</p>
+        </div>
+      </div>
+
+      
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden glass-card p-2.5 shadow-2xl shadow-indigo-500/10">
+          <div class="relative rounded-2xl overflow-hidden aspect-[16/10] bg-zinc-950">
+            <img src="assets/aww.jpeg" alt="kucing" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/20 to-transparent"></div>
+            <div class="absolute top-3 left-3 flex items-center gap-2">
+            </div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-white font-semibold text-sm" id="card-name">Alfi A.N</p>
+                <p class="text-zinc-300 text-xs font-mono" id="card-handle">youtube.com/@alfia.n4442</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-200 border border-rose-500/30 text-[11px] font-mono">YouTube</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 pt-2.5">
+            <div class="rounded-xl bg-slate-900/5 dark:bg-white/5 p-3 text-center">
+              <p class="text-[11px] text-slate-500 dark:text-zinc-400">Video</p>
+              <p class="text-sm font-bold font-mono mt-0.5" id="hero-stat-videos">7</p>
+            </div>
+            <div class="rounded-xl bg-slate-900/5 dark:bg-white/5 p-3 text-center">
+              <p class="text-[11px] text-slate-500 dark:text-zinc-400">Tayangan</p>
+              <p class="text-sm font-bold font-mono mt-0.5" id="hero-stat-views">875</p>
+            </div>
+            <div class="rounded-xl bg-slate-900/5 dark:bg-white/5 p-3 text-center">
+              <p class="text-[11px] text-slate-500 dark:text-zinc-400">Durasi</p>
+              <p class="text-sm font-bold font-mono mt-0.5" id="hero-stat-duration">2j 22m</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="sorotan" class="py-16 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto space-y-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-widest text-indigo-500 dark:text-indigo-400 mb-2">01 / Ringkasan Channel</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Statistik &amp; Video Sorotan</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-500 dark:text-zinc-400">Data YouTube @alfia.n4442</p>
+      </div>
+
+      
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs text-slate-500 dark:text-zinc-400">Total Video</span>
+            <i data-lucide="film" class="w-4 h-4 text-indigo-400"></i>
+          </div>
+          <p class="text-2xl sm:text-3xl font-extrabold font-mono" id="stat-total-videos">7</p>
+          <p class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1">Arsip terindeks</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs text-slate-500 dark:text-zinc-400">Total Tayangan</span>
+            <i data-lucide="eye" class="w-4 h-4 text-cyan-400"></i>
+          </div>
+          <p class="text-2xl sm:text-3xl font-extrabold font-mono" id="stat-total-views">875</p>
+          <p class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1">Akumulasi views</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs text-slate-500 dark:text-zinc-400">Total Suka</span>
+            <i data-lucide="thumbs-up" class="w-4 h-4 text-pink-400"></i>
+          </div>
+          <p class="text-2xl sm:text-3xl font-extrabold font-mono" id="stat-total-likes">103</p>
+          <p class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1">Interaksi positif</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs text-slate-500 dark:text-zinc-400">Total Durasi</span>
+            <i data-lucide="clock" class="w-4 h-4 text-emerald-400"></i>
+          </div>
+          <p class="text-2xl sm:text-3xl font-extrabold font-mono" id="stat-total-duration">2j 22m</p>
+          <p class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1" id="stat-total-seconds">2 jam 22 menit 47 detik</p>
+        </div>
+      </div>
+
+     
+      <div id="featured-card" class="glass-card rounded-3xl overflow-hidden reveal"></div>
+    </div>
+  </section>
+
+  
+  <section id="katalog" class="py-16 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-widest text-indigo-500 dark:text-indigo-400 mb-2">02 / Katalog Karya</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Semua Video YouTube</h2>
+        </div>
+
+        
+        <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+          <div class="relative flex-1 sm:w-60">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="search-input" type="text" placeholder="Cari judul video..." class="w-full pl-10 pr-4 py-2.5 rounded-xl glass-card text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <select id="sort-select" class="px-4 py-2.5 rounded-xl glass-card text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white dark:bg-zinc-900">
+            <option value="newest">Terbaru</option>
+            <option value="oldest">Terlama</option>
+            <option value="views">Views Terbanyak</option>
+            <option value="duration">Durasi Terpanjang</option>
+          </select>
+        </div>
+      </div>
+
+      
+      <div class="reveal flex flex-wrap items-center justify-between gap-4 mb-8">
+        <div class="flex flex-wrap gap-2" id="category-filters">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white shadow-md shadow-indigo-500/20 transition-all">Semua</button>
+          <button type="button" data-filter="kreatif" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold glass-card text-slate-600 dark:text-zinc-300 hover:bg-slate-900/5 dark:hover:bg-white/10 transition-all">Kreatif &amp; Kampanye</button>
+          <button type="button" data-filter="edukasi" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold glass-card text-slate-600 dark:text-zinc-300 hover:bg-slate-900/5 dark:hover:bg-white/10 transition-all">Edukasi &amp; Tutorial</button>
+          <button type="button" data-filter="live" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold glass-card text-slate-600 dark:text-zinc-300 hover:bg-slate-900/5 dark:hover:bg-white/10 transition-all">Live Stream</button>
+        </div>
+        <span class="text-xs font-mono text-slate-500 dark:text-zinc-400" id="showing-count">Menampilkan 7 video</span>
+      </div>
+
+      
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="videos-grid"></div>
+      <div id="empty-state" class="hidden glass-card rounded-3xl p-10 text-center space-y-3">
+        <i data-lucide="video-off" class="w-8 h-8 mx-auto text-slate-400"></i>
+        <p class="font-semibold">Tidak ada video yang cocok</p>
+        <p class="text-xs text-slate-500 dark:text-zinc-400">Coba ubah kata kunci pencarian atau pilih kategori "Semua".</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="alur" class="py-16 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal mb-10">
+        <p class="text-xs font-mono uppercase tracking-widest text-indigo-500 dark:text-indigo-400 mb-2">03 / Proses Kreatif</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Alur Produksi &amp; Editing Video</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="glass-card rounded-3xl p-6 sm:p-7 reveal space-y-4">
+          <div class="w-11 h-11 rounded-2xl bg-indigo-500/10 text-indigo-500 dark:text-indigo-400 flex items-center justify-center">
+            <i data-lucide="scissors" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-[11px] font-mono text-indigo-400 mb-1">TAHAP 01</p>
+            <h3 class="text-lg font-bold mb-2">Kurasi Momen &amp; Rough Cut</h3>
+            <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+              Memilih segmen terbaik dari rekaman gameplay berdurasi panjang maupun materi tutorial agar alur video tetap padat dan enak diikuti.
+            </p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-6 sm:p-7 reveal space-y-4">
+          <div class="w-11 h-11 rounded-2xl bg-cyan-500/10 text-cyan-500 dark:text-cyan-400 flex items-center justify-center">
+            <i data-lucide="sliders" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-[11px] font-mono text-cyan-400 mb-1">TAHAP 02</p>
+            <h3 class="text-lg font-bold mb-2">Pacing, Audio &amp; Visual</h3>
+            <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+              Menjaga ritme potongan, kejelasan suara narasi atau komunikasi tim, serta penyesuaian visual agar nyaman ditonton di layar desktop maupun ponsel.
+            </p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-6 sm:p-7 reveal space-y-4">
+          <div class="w-11 h-11 rounded-2xl bg-pink-500/10 text-pink-500 dark:text-pink-400 flex items-center justify-center">
+            <i data-lucide="upload-cloud" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-[11px] font-mono text-pink-400 mb-1">TAHAP 03</p>
+            <h3 class="text-lg font-bold mb-2">Thumbnail &amp; Publikasi</h3>
+            <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+              Pengemasan judul, thumbnail, dan kategori konten sebelum rilis ke YouTube serta pengarsipan ulang ke portofolio digital.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="kontak" class="py-16 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="glass-card rounded-3xl p-6 sm:p-10 reveal relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-64 h-64 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="grid lg:grid-cols-12 gap-8 relative z-10 items-center">
+          <div class="lg:col-span-6 space-y-4">
+            <p class="text-xs font-mono uppercase tracking-widest text-indigo-500 dark:text-indigo-400">04 / Hubungi &amp; Ikuti</p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Tertarik Berkolaborasi?</h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-zinc-400 leading-relaxed">
+              Kunjungi channel YouTube untuk melihat arsip video terbaru atau salin tautan channel untuk dibagikan sebagai referensi portofolio editing.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a id="footer-yt-link" href="https://youtube.com/@alfia.n4442?si=LzJfEaSS11Cz9NdE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold shadow-lg shadow-rose-500/20 transition-colors">
+                <i data-lucide="youtube" class="w-4 h-4"></i>
+                <span>Kunjungi @alfia.n4442</span>
+              </a>
+              <button id="copy-channel-btn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-card hover:bg-slate-900/5 dark:hover:bg-white/10 text-sm font-semibold transition-colors">
+                <i data-lucide="copy" class="w-4 h-4 text-indigo-400"></i>
+                <span>Salin Link Channel</span>
+              </button>
+            </div>
+          </div>
+
+          <form id="contact-form" class="lg:col-span-6 space-y-3.5">
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <input id="input-name" type="text" required placeholder="Nama Anda" class="w-full px-4 py-3 rounded-xl bg-white/75 dark:bg-zinc-900/80 border border-slate-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm" />
+              <input id="input-email" type="email" required placeholder="Email kontak" class="w-full px-4 py-3 rounded-xl bg-white/75 dark:bg-zinc-900/80 border border-slate-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm" />
+            </div>
+            <textarea id="input-message" rows="3" required placeholder="Tuliskan kebutuhan editing video atau kolaborasi..." class="w-full px-4 py-3 rounded-xl bg-white/75 dark:bg-zinc-900/80 border border-slate-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm resize-none"></textarea>
+            <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-500 hover:opacity-95 text-white font-semibold text-sm shadow-lg shadow-indigo-500/20 transition-all">
+              <span>Kirim Pesan</span>
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="py-10 px-4 sm:px-6 border-t border-slate-200/70 dark:border-zinc-800/80">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-zinc-400">
+      <p><span id="footer-name">Alfi A.N</span> (<span id="footer-handle">@alfia.n4442</span>). Portofolio Editing &amp; YouTube.</p>
+      <a href="#beranda" class="inline-flex items-center gap-1.5 hover:text-indigo-400 transition-colors">
+        <span>Kembali ke atas</span>
+        <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+      </a>
+    </div>
+  </footer>
+
+  
+  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-card rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-white/15 bg-white dark:bg-zinc-950 max-h-[92vh] overflow-y-auto">
+      <div class="relative aspect-[16/9] bg-black" id="modal-media-container"></div>
+      <div class="p-6 sm:p-8 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span id="modal-category" class="px-3 py-1 rounded-full text-xs font-mono bg-indigo-500/15 text-indigo-500 dark:text-indigo-300"></span>
+            <span id="modal-duration" class="px-2.5 py-1 rounded-full text-xs font-mono bg-slate-200 dark:bg-zinc-800 text-slate-700 dark:text-zinc-300"></span>
+          </div>
+          <span id="modal-date" class="text-xs font-mono text-slate-500 dark:text-zinc-400"></span>
+        </div>
+
+        <h3 id="modal-title" class="text-xl sm:text-2xl font-bold leading-snug"></h3>
+
+        <div class="flex flex-wrap items-center gap-4 text-xs font-mono text-slate-600 dark:text-zinc-400">
+          <span class="inline-flex items-center gap-1.5"><i data-lucide="eye" class="w-3.5 h-3.5 text-cyan-400"></i> <span id="modal-views"></span> tayangan</span>
+          <span class="inline-flex items-center gap-1.5"><i data-lucide="thumbs-up" class="w-3.5 h-3.5 text-pink-400"></i> <span id="modal-likes"></span> suka</span>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-100 dark:bg-zinc-900/90 border border-slate-200/70 dark:border-zinc-800">
+          <p class="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-1">Deskripsi Video</p>
+          <p id="modal-desc" class="text-sm text-slate-700 dark:text-zinc-300 whitespace-pre-line"></p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <div class="flex flex-wrap gap-2">
+            <button id="modal-embed-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i>
+              <span>Putar Embed</span>
+            </button>
+            <a id="modal-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-semibold transition-colors">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              <span>Tonton di YouTube</span>
+            </a>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="modal-delete-btn" type="button" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold text-rose-500 hover:bg-rose-500/10 transition-colors">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              <span>Hapus</span>
+            </button>
+            <button id="close-video-modal" type="button" class="px-4 py-2.5 rounded-xl glass-card text-xs font-semibold hover:bg-slate-900/5 dark:hover:bg-white/10 transition-colors">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="add-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-card rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl bg-white dark:bg-zinc-950 border border-white/15 space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold">Tambah Video Editing Baru</h3>
+        <button id="close-add-modal" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-slate-900/5 dark:hover:bg-white/10" aria-label="Tutup">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="add-form" class="space-y-4">
+        <div>
+          <label for="add-url" class="block text-xs font-medium mb-1">URL Video YouTube</label>
+          <input id="add-url" type="url" required placeholder="https://www.youtube.com/watch?v=..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+        </div>
+        <div>
+          <label for="add-title" class="block text-xs font-medium mb-1">Judul Karya</label>
+          <input id="add-title" type="text" required placeholder="Mis: Montage Valorant — Edit Cepat" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="add-category" class="block text-xs font-medium mb-1">Kategori</label>
+            <select id="add-category" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm">
+              <option value="kreatif">Kreatif &amp; Kampanye</option>
+              <option value="edukasi">Edukasi &amp; Tutorial</option>
+              <option value="live">Live Stream</option>
+            </select>
+          </div>
+          <div>
+            <label for="add-duration" class="block text-xs font-medium mb-1">Durasi (menit:detik)</label>
+            <input id="add-duration" type="text" placeholder="03:45" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+          </div>
+        </div>
+        <div>
+          <label for="add-desc" class="block text-xs font-medium mb-1">Catatan Editing</label>
+          <textarea id="add-desc" rows="2" placeholder="Software, teknik cut, atau catatan singkat..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm resize-none"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancel-add-btn" class="px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">Batal</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold">Simpan ke Katalog</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+  <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-card rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl bg-white dark:bg-zinc-950 border border-white/15 space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold">Sesuaikan Profil Channel</h3>
+        <button id="close-customize-modal" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-slate-900/5 dark:hover:bg-white/10" aria-label="Tutup">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="customize-form" class="space-y-4">
+        <div>
+          <label for="cfg-name" class="block text-xs font-medium mb-1">Nama Tampilan</label>
+          <input id="cfg-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+        </div>
+        <div>
+          <label for="cfg-handle" class="block text-xs font-medium mb-1">Handle YouTube</label>
+          <input id="cfg-handle" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+        </div>
+        <div>
+          <label for="cfg-role" class="block text-xs font-medium mb-1">Peran / Tagline</label>
+          <input id="cfg-role" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm" />
+        </div>
+        <div>
+          <label for="cfg-bio" class="block text-xs font-medium mb-1">Deskripsi Hero</label>
+          <textarea id="cfg-bio" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-sm resize-none"></textarea>
+        </div>
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button id="reset-customize-btn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-white">Reset Default</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-semibold shadow-xl">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
